@@ -11,4 +11,4 @@
 - ⚡ Fun fact: Big Fan of the :shrug: emoji
 
 
-![Stefan's GitHub stats](https://stats.stefanrs.me/api?username=stefanrsathianathen&count_private=true&show_icons=true&theme=cobalt&hide_title=true&include_all_commits=true)
+![Stefan's GitHub stats](https://github-readme-stats.vercel.app/api?username=stefanrsathianathen&count_private=true&show_icons=true&theme=cobalt&hide_title=true&include_all_commits=true)
