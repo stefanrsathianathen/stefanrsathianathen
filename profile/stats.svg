@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Stefan Sathianathen&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 6, Total Commits  : 4191, Total PRs: 1303, Total Issues: 219, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 6, Total Commits  : 4194, Total PRs: 1305, Total Issues: 219, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.12295465106331;
+        stroke-dashoffset: 82.1181906770328;
       }
     }
   
